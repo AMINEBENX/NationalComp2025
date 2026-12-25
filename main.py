@@ -3,7 +3,7 @@ import sys
 import traceback
 import math
 import random
-# --- Constants & Configuration ---
+
 SCREEN_WIDTH = 1920
 SCREEN_HEIGHT = 1080
 FPS = 60
