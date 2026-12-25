@@ -4,8 +4,8 @@ import traceback
 import math
 import random
 # --- Constants & Configuration ---
-SCREEN_WIDTH = 1280
-SCREEN_HEIGHT = 720
+SCREEN_WIDTH = 1920
+SCREEN_HEIGHT = 1080
 FPS = 60
 # Layout
 GAME_VIEW_WIDTH = int(SCREEN_WIDTH * 0.6)
